@@ -1,0 +1,15 @@
+
+[
+  {
+    "certificateId": "NEX-2026-001",
+    "name": "Riya Sharma",
+    "program": "AI-Native Full Stack",
+    "issueDate": "2026-12-20"
+  },
+  {
+    "certificateId": "NEX-2026-002",
+    "name": "John Doe",
+    "program": "UX Design",
+    "issueDate": "2026-12-20"
+  }
+]
