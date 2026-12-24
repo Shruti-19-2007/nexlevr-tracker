@@ -81,13 +81,23 @@ async function InternDashboardContent() {
     <main className="min-h-screen bg-gray-950 px-4 py-10 text-white">
       <div className="mx-auto max-w-5xl space-y-8">
 
+        
         <header className="rounded-2xl border border-gray-800 bg-gray-900 p-6">
-          <p className="text-sm text-blue-400">NEXLEVR INTERN PORTAL</p>
-          <h1 className="mt-2 text-3xl font-bold">
-            Welcome, {profile.full_name}
-          </h1>
-          <p className="mt-2 text-gray-400">{profile.email}</p>
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <p className="text-sm text-blue-400">NEXLEVR INTERN PORTAL</p>
+
+              <h1 className="mt-2 text-3xl font-bold">
+               Welcome, {profile.full_name}
+              </h1>
+
+              <p className="mt-2 text-gray-400">{profile.email}</p>
+           </div>
+
+             <LogoutButton />
+          </div>
         </header>
+
 
         <section className="grid gap-4 sm:grid-cols-3">
           <div className="rounded-xl border border-gray-800 bg-gray-900 p-5">
@@ -166,8 +176,6 @@ async function InternDashboardContent() {
                     <span className="rounded-full bg-blue-950 px-3 py-1 text-sm text-blue-300">
                       {task.status.replace("_", " ")}
                     </span>
-
-                     <LogoutButton />
                   </div>
 
                   <p className="mt-3 text-gray-400">
