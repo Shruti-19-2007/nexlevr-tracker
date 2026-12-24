@@ -1,4 +1,5 @@
 
+import LogoutButton from "./logout-button";
 import SubmitTaskForm from "./submit-task-form";
 import { Suspense } from "react";
 import { connection } from "next/server";
@@ -165,6 +166,8 @@ async function InternDashboardContent() {
                     <span className="rounded-full bg-blue-950 px-3 py-1 text-sm text-blue-300">
                       {task.status.replace("_", " ")}
                     </span>
+
+                     <LogoutButton />
                   </div>
 
                   <p className="mt-3 text-gray-400">
